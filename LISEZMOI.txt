@@ -1,0 +1,87 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                   🌿 TERANGA LÉGUMES 🌿                           ║
+║        La fraîcheur du marché, la teranga en plus                 ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+Bienvenue dans Teranga Légumes !
+
+Cette plateforme e-commerce complète est prête à être utilisée.
+
+═══════════════════════════════════════════════════════════════════
+📋 DÉMARRAGE RAPIDE (3 ÉTAPES)
+═══════════════════════════════════════════════════════════════════
+
+1️⃣  CONFIGURER LA BASE DE DONNÉES
+   → Double-cliquez sur: SETUP_DATABASE.bat
+   → Suivez les instructions à l'écran
+
+2️⃣  LANCER L'APPLICATION
+   → Double-cliquez sur: RUN.bat
+   → L'application s'ouvrira automatiquement
+
+3️⃣  TESTER
+   → Naviguez sur http://localhost:3000
+   → Explorez les produits, ajoutez au panier, passez commande
+
+═══════════════════════════════════════════════════════════════════
+📚 DOCUMENTATION DISPONIBLE
+═══════════════════════════════════════════════════════════════════
+
+📖 README.md           - Documentation complète
+🚀 QUICKSTART.md       - Démarrage rapide (6 minutes)
+🔧 INSTALLATION.md     - Guide d'installation détaillé
+🌐 DEPLOYMENT.md       - Guide de déploiement production
+🤝 CONTRIBUTING.md     - Guide de contribution
+📝 CHANGELOG.md        - Historique des versions
+📊 PROJECT_SUMMARY.md  - Résumé du projet
+
+═══════════════════════════════════════════════════════════════════
+✨ FONCTIONNALITÉS PRINCIPALES
+═══════════════════════════════════════════════════════════════════
+
+✅ Catalogue de 12 produits avec images
+✅ 6 catégories de légumes
+✅ Recherche et filtres avancés
+✅ Panier avec persistance
+✅ Processus de commande complet
+✅ Formulaire de contact
+✅ Design responsive (mobile, tablette, desktop)
+✅ Interface moderne en français
+
+═══════════════════════════════════════════════════════════════════
+🛠️ TECHNOLOGIES UTILISÉES
+═══════════════════════════════════════════════════════════════════
+
+Frontend:  React 18 + TailwindCSS + Vite
+Backend:   PHP 8 + MySQL
+Icônes:    Lucide React
+Build:     Vite (ultra-rapide)
+
+═══════════════════════════════════════════════════════════════════
+📞 BESOIN D'AIDE ?
+═══════════════════════════════════════════════════════════════════
+
+1. Consultez README.md pour la documentation complète
+2. Vérifiez INSTALLATION.md pour les problèmes courants
+3. Lisez QUICKSTART.md pour un démarrage rapide
+
+═══════════════════════════════════════════════════════════════════
+🎯 PROCHAINES ÉTAPES
+═══════════════════════════════════════════════════════════════════
+
+1. ✅ Installer les dépendances (déjà fait!)
+2. 🗄️  Configurer la base de données (SETUP_DATABASE.bat)
+3. 🚀 Lancer l'application (RUN.bat)
+4. 🧪 Tester toutes les fonctionnalités
+5. 🎨 Personnaliser selon vos besoins
+6. 🌐 Déployer en production (voir DEPLOYMENT.md)
+
+═══════════════════════════════════════════════════════════════════
+
+Fait avec ❤️ au Sénégal pour promouvoir l'agriculture locale
+
+Version: 1.0.0
+Licence: MIT
+Contact: contact@terangalegumes.sn
+
+═══════════════════════════════════════════════════════════════════
